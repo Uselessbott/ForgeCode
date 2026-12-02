@@ -1,0 +1,169 @@
+E/AndroidRuntime(13715): FATAL EXCEPTION: main
+E/AndroidRuntime(13715): Process: com.oplus.sau, PID: 13715
+E/AndroidRuntime(13715): java.lang.RuntimeException: Unable to create service com.oplusos.sau.service.SAUAppService: java.lang.SecurityException: Failed to find provider downloads for user 0; expected to find a valid ContentProvider for this authority
+E/AndroidRuntime(13715): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4933)
+E/AndroidRuntime(13715): 	at android.app.ActivityThread.-$$Nest$mhandleCreateService(ActivityThread.java:0)
+E/AndroidRuntime(13715): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2444)
+E/AndroidRuntime(13715): 	at android.os.Handler.dispatchMessage(Handler.java:106)
+E/AndroidRuntime(13715): 	at android.os.Looper.loopOnce(Looper.java:257)
+E/AndroidRuntime(13715): 	at android.os.Looper.loop(Looper.java:368)
+E/AndroidRuntime(13715): 	at android.app.ActivityThread.main(ActivityThread.java:8815)
+E/AndroidRuntime(13715): 	at java.lang.reflect.Method.invoke(Native Method)
+E/AndroidRuntime(13715): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:572)
+E/AndroidRuntime(13715): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1049)
+E/AndroidRuntime(13715): Caused by: java.lang.SecurityException: Failed to find provider downloads for user 0; expected to find a valid ContentProvider for this authority
+E/AndroidRuntime(13715): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3087)
+E/AndroidRuntime(13715): 	at android.os.Parcel.createException(Parcel.java:3071)
+E/AndroidRuntime(13715): 	at android.os.Parcel.readException(Parcel.java:3054)
+E/AndroidRuntime(13715): 	at android.os.Parcel.readException(Parcel.java:2996)
+E/AndroidRuntime(13715): 	at android.content.IContentService$Stub$Proxy.registerContentObserver(IContentService.java:1032)
+E/AndroidRuntime(13715): 	at android.content.ContentResolver.registerContentObserver(ContentResolver.java:2772)
+E/AndroidRuntime(13715): 	at android.content.ContentResolver.registerContentObserver(ContentResolver.java:2720)
+E/AndroidRuntime(13715): 	at com.oplus.providers.downloads.DownloadManager.registerContentObserver(DownloadManager.java:3)
+E/AndroidRuntime(13715): 	at com.oplus.providers.downloads.DownloadManager.registerDownloadStatesCallback(DownloadManager.java:2)
+E/AndroidRuntime(13715): 	at e2.d.g(DownloadHelper.java:3)
+E/AndroidRuntime(13715): 	at com.oplusos.sau.service.SAUAppService.onCreate(SAUAppService.java:7)
+E/AndroidRuntime(13715): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4908)
+E/AndroidRuntime(13715): 	... 9 more
+E/AndroidRuntime(13715): Caused by: android.os.RemoteException: Remote stack trace:
+E/AndroidRuntime(13715): 	at com.android.server.content.ContentService.registerContentObserver(ContentService.java:394)
+E/AndroidRuntime(13715): 	at android.content.IContentService$Stub.onTransact(IContentService.java:486)
+E/AndroidRuntime(13715): 	at android.os.Binder.execTransactInternal(Binder.java:1387)
+E/AndroidRuntime(13715): 	at android.os.Binder.execTransact(Binder.java:1299)
+E/AndroidRuntime(13715): 
+E/AndroidRuntime(15024): FATAL EXCEPTION: main
+E/AndroidRuntime(15024): Process: com.oplus.sau, PID: 15024
+E/AndroidRuntime(15024): java.lang.RuntimeException: Unable to create service com.oplusos.sau.service.SAUAppService: java.lang.SecurityException: Failed to find provider downloads for user 0; expected to find a valid ContentProvider for this authority
+E/AndroidRuntime(15024): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4933)
+E/AndroidRuntime(15024): 	at android.app.ActivityThread.-$$Nest$mhandleCreateService(ActivityThread.java:0)
+E/AndroidRuntime(15024): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2444)
+E/AndroidRuntime(15024): 	at android.os.Handler.dispatchMessage(Handler.java:106)
+E/AndroidRuntime(15024): 	at android.os.Looper.loopOnce(Looper.java:257)
+E/AndroidRuntime(15024): 	at android.os.Looper.loop(Looper.java:368)
+E/AndroidRuntime(15024): 	at android.app.ActivityThread.main(ActivityThread.java:8815)
+E/AndroidRuntime(15024): 	at java.lang.reflect.Method.invoke(Native Method)
+E/AndroidRuntime(15024): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:572)
+E/AndroidRuntime(15024): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1049)
+E/AndroidRuntime(15024): Caused by: java.lang.SecurityException: Failed to find provider downloads for user 0; expected to find a valid ContentProvider for this authority
+E/AndroidRuntime(15024): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3087)
+E/AndroidRuntime(15024): 	at android.os.Parcel.createException(Parcel.java:3071)
+E/AndroidRuntime(15024): 	at android.os.Parcel.readException(Parcel.java:3054)
+E/AndroidRuntime(15024): 	at android.os.Parcel.readException(Parcel.java:2996)
+E/AndroidRuntime(15024): 	at android.content.IContentService$Stub$Proxy.registerContentObserver(IContentService.java:1032)
+E/AndroidRuntime(15024): 	at android.content.ContentResolver.registerContentObserver(ContentResolver.java:2772)
+E/AndroidRuntime(15024): 	at android.content.ContentResolver.registerContentObserver(ContentResolver.java:2720)
+E/AndroidRuntime(15024): 	at com.oplus.providers.downloads.DownloadManager.registerContentObserver(DownloadManager.java:3)
+E/AndroidRuntime(15024): 	at com.oplus.providers.downloads.DownloadManager.registerDownloadStatesCallback(DownloadManager.java:2)
+E/AndroidRuntime(15024): 	at e2.d.g(DownloadHelper.java:3)
+E/AndroidRuntime(15024): 	at com.oplusos.sau.service.SAUAppService.onCreate(SAUAppService.java:7)
+E/AndroidRuntime(15024): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4908)
+E/AndroidRuntime(15024): 	... 9 more
+E/AndroidRuntime(15024): Caused by: android.os.RemoteException: Remote stack trace:
+E/AndroidRuntime(15024): 	at com.android.server.content.ContentService.registerContentObserver(ContentService.java:394)
+E/AndroidRuntime(15024): 	at android.content.IContentService$Stub.onTransact(IContentService.java:486)
+E/AndroidRuntime(15024): 	at android.os.Binder.execTransactInternal(Binder.java:1387)
+E/AndroidRuntime(15024): 	at android.os.Binder.execTransact(Binder.java:1299)
+E/AndroidRuntime(15024): 
+E/AndroidRuntime(21173): FATAL EXCEPTION: main
+E/AndroidRuntime(21173): Process: com.oplus.sau, PID: 21173
+E/AndroidRuntime(21173): java.lang.RuntimeException: Unable to create service com.oplusos.sau.service.SAUAppService: java.lang.SecurityException: Failed to find provider downloads for user 0; expected to find a valid ContentProvider for this authority
+E/AndroidRuntime(21173): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4933)
+E/AndroidRuntime(21173): 	at android.app.ActivityThread.-$$Nest$mhandleCreateService(ActivityThread.java:0)
+E/AndroidRuntime(21173): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2444)
+E/AndroidRuntime(21173): 	at android.os.Handler.dispatchMessage(Handler.java:106)
+E/AndroidRuntime(21173): 	at android.os.Looper.loopOnce(Looper.java:257)
+E/AndroidRuntime(21173): 	at android.os.Looper.loop(Looper.java:368)
+E/AndroidRuntime(21173): 	at android.app.ActivityThread.main(ActivityThread.java:8815)
+E/AndroidRuntime(21173): 	at java.lang.reflect.Method.invoke(Native Method)
+E/AndroidRuntime(21173): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:572)
+E/AndroidRuntime(21173): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1049)
+E/AndroidRuntime(21173): Caused by: java.lang.SecurityException: Failed to find provider downloads for user 0; expected to find a valid ContentProvider for this authority
+E/AndroidRuntime(21173): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3087)
+E/AndroidRuntime(21173): 	at android.os.Parcel.createException(Parcel.java:3071)
+E/AndroidRuntime(21173): 	at android.os.Parcel.readException(Parcel.java:3054)
+E/AndroidRuntime(21173): 	at android.os.Parcel.readException(Parcel.java:2996)
+E/AndroidRuntime(21173): 	at android.content.IContentService$Stub$Proxy.registerContentObserver(IContentService.java:1032)
+E/AndroidRuntime(21173): 	at android.content.ContentResolver.registerContentObserver(ContentResolver.java:2772)
+E/AndroidRuntime(21173): 	at android.content.ContentResolver.registerContentObserver(ContentResolver.java:2720)
+E/AndroidRuntime(21173): 	at com.oplus.providers.downloads.DownloadManager.registerContentObserver(DownloadManager.java:3)
+E/AndroidRuntime(21173): 	at com.oplus.providers.downloads.DownloadManager.registerDownloadStatesCallback(DownloadManager.java:2)
+E/AndroidRuntime(21173): 	at e2.d.g(DownloadHelper.java:3)
+E/AndroidRuntime(21173): 	at com.oplusos.sau.service.SAUAppService.onCreate(SAUAppService.java:7)
+E/AndroidRuntime(21173): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4908)
+E/AndroidRuntime(21173): 	... 9 more
+E/AndroidRuntime(21173): Caused by: android.os.RemoteException: Remote stack trace:
+E/AndroidRuntime(21173): 	at com.android.server.content.ContentService.registerContentObserver(ContentService.java:394)
+E/AndroidRuntime(21173): 	at android.content.IContentService$Stub.onTransact(IContentService.java:486)
+E/AndroidRuntime(21173): 	at android.os.Binder.execTransactInternal(Binder.java:1387)
+E/AndroidRuntime(21173): 	at android.os.Binder.execTransact(Binder.java:1299)
+E/AndroidRuntime(21173): 
+E/AndroidRuntime(21456): FATAL EXCEPTION: main
+E/AndroidRuntime(21456): Process: com.oplus.sau, PID: 21456
+E/AndroidRuntime(21456): java.lang.RuntimeException: Unable to create service com.oplusos.sau.service.SAUAppService: java.lang.SecurityException: Failed to find provider downloads for user 0; expected to find a valid ContentProvider for this authority
+E/AndroidRuntime(21456): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4933)
+E/AndroidRuntime(21456): 	at android.app.ActivityThread.-$$Nest$mhandleCreateService(ActivityThread.java:0)
+E/AndroidRuntime(21456): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2444)
+E/AndroidRuntime(21456): 	at android.os.Handler.dispatchMessage(Handler.java:106)
+E/AndroidRuntime(21456): 	at android.os.Looper.loopOnce(Looper.java:257)
+E/AndroidRuntime(21456): 	at android.os.Looper.loop(Looper.java:368)
+E/AndroidRuntime(21456): 	at android.app.ActivityThread.main(ActivityThread.java:8815)
+E/AndroidRuntime(21456): 	at java.lang.reflect.Method.invoke(Native Method)
+E/AndroidRuntime(21456): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:572)
+E/AndroidRuntime(21456): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1049)
+E/AndroidRuntime(21456): Caused by: java.lang.SecurityException: Failed to find provider downloads for user 0; expected to find a valid ContentProvider for this authority
+E/AndroidRuntime(21456): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3087)
+E/AndroidRuntime(21456): 	at android.os.Parcel.createException(Parcel.java:3071)
+E/AndroidRuntime(21456): 	at android.os.Parcel.readException(Parcel.java:3054)
+E/AndroidRuntime(21456): 	at android.os.Parcel.readException(Parcel.java:2996)
+E/AndroidRuntime(21456): 	at android.content.IContentService$Stub$Proxy.registerContentObserver(IContentService.java:1032)
+E/AndroidRuntime(21456): 	at android.content.ContentResolver.registerContentObserver(ContentResolver.java:2772)
+E/AndroidRuntime(21456): 	at android.content.ContentResolver.registerContentObserver(ContentResolver.java:2720)
+E/AndroidRuntime(21456): 	at com.oplus.providers.downloads.DownloadManager.registerContentObserver(DownloadManager.java:3)
+E/AndroidRuntime(21456): 	at com.oplus.providers.downloads.DownloadManager.registerDownloadStatesCallback(DownloadManager.java:2)
+E/AndroidRuntime(21456): 	at e2.d.g(DownloadHelper.java:3)
+E/AndroidRuntime(21456): 	at com.oplusos.sau.service.SAUAppService.onCreate(SAUAppService.java:7)
+E/AndroidRuntime(21456): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4908)
+E/AndroidRuntime(21456): 	... 9 more
+E/AndroidRuntime(21456): Caused by: android.os.RemoteException: Remote stack trace:
+E/AndroidRuntime(21456): 	at com.android.server.content.ContentService.registerContentObserver(ContentService.java:394)
+E/AndroidRuntime(21456): 	at android.content.IContentService$Stub.onTransact(IContentService.java:486)
+E/AndroidRuntime(21456): 	at android.os.Binder.execTransactInternal(Binder.java:1387)
+E/AndroidRuntime(21456): 	at android.os.Binder.execTransact(Binder.java:1299)
+E/AndroidRuntime(21456): 
+E/AndroidRuntime( 5772): FATAL EXCEPTION: main
+E/AndroidRuntime( 5772): PID: 5772
+E/AndroidRuntime( 5772): java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.CharSequence android.view.accessibility.AccessibilityNodeInfo.getContentDescription()' on a null object reference
+E/AndroidRuntime( 5772): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.childNafCheck(AccessibilityNodeInfoDumper.java:296)
+E/AndroidRuntime( 5772): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.nafCheck(AccessibilityNodeInfoDumper.java:276)
+E/AndroidRuntime( 5772): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:200)
+E/AndroidRuntime( 5772): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:225)
+E/AndroidRuntime( 5772): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:225)
+E/AndroidRuntime( 5772): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:225)
+E/AndroidRuntime( 5772): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:225)
+E/AndroidRuntime( 5772): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:225)
+E/AndroidRuntime( 5772): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:225)
+E/AndroidRuntime( 5772): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:225)
+E/AndroidRuntime( 5772): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpWindowToFile(AccessibilityNodeInfoDumper.java:96)
+E/AndroidRuntime( 5772): 	at com.android.commands.uiautomator.DumpCommand.run(DumpCommand.java:111)
+E/AndroidRuntime( 5772): 	at com.android.commands.uiautomator.Launcher.main(Launcher.java:83)
+E/AndroidRuntime( 5772): 	at com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)
+E/AndroidRuntime( 5772): 	at com.android.internal.os.RuntimeInit.main(RuntimeInit.java:379)
+E/AndroidRuntime( 5772): Error reporting crash
+E/AndroidRuntime( 5772): java.lang.RuntimeException: Bad file descriptor
+E/AndroidRuntime( 5772): 	at android.os.BinderProxy.transactNative(Native Method)
+E/AndroidRuntime( 5772): 	at android.os.BinderProxy.transact(BinderProxy.java:685)
+E/AndroidRuntime( 5772): 	at android.os.IServiceManager$Stub$Proxy.checkService(IServiceManager.java:443)
+E/AndroidRuntime( 5772): 	at android.os.ServiceManagerProxy.getService(ServiceManagerNative.java:63)
+E/AndroidRuntime( 5772): 	at android.os.ServiceManager.rawGetService(ServiceManager.java:378)
+E/AndroidRuntime( 5772): 	at android.os.ServiceManager.getService(ServiceManager.java:147)
+E/AndroidRuntime( 5772): 	at android.app.ActivityManager$3.create(ActivityManager.java:5217)
+E/AndroidRuntime( 5772): 	at android.app.ActivityManager$3.create(ActivityManager.java:5214)
+E/AndroidRuntime( 5772): 	at android.util.Singleton.get(Singleton.java:43)
+E/AndroidRuntime( 5772): 	at android.app.ActivityManager.getService(ActivityManager.java:5205)
+E/AndroidRuntime( 5772): 	at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:175)
+E/AndroidRuntime( 5772): 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1098)
+E/AndroidRuntime( 5772): 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1093)
+E/AndroidRuntime( 5772): 	at java.lang.Thread.dispatchUncaughtException(Thread.java:3380)
+E/OplusThermalStats( 2757): Error getting package info: dev.forgebox.app
+E/UAH_JNI ( 2757): uah_event_acquire ! cmdId: 301 ,strPkg: pkgName:dev.forge.launcher,type:2,activityName:null,isFocused:false|pkgName:dev.forgebox.app,type:1,activityName:dev.forgebox.app/.MainActivity,isFocused:true|pkgName:com.android.launcher,type:1,activityName:com.android.launcher/com.android.quickstep.RecentsActivity,isFocused:false, strIdent: OplusUAwareService, timeout: -1
+E/UAH_JNI ( 2757): uah_event_acquire ! cmdId: 301 ,strPkg: pkgName:dev.forge.launcher,type:2,activityName:null,isFocused:true|pkgName:dev.forgebox.app,type:1,activityName:dev.forgebox.app/.MainActivity,isFocused:false|pkgName:com.android.launcher,type:1,activityName:com.android.launcher/com.android.quickstep.RecentsActivity,isFocused:false, strIdent: OplusUAwareService, timeout: -1
