@@ -20,3 +20,7 @@ _tmp_fix*.py
 *.jks
 *.keystore
 *.log
+
+# build artifacts and caches
+target/
+node_modules/
